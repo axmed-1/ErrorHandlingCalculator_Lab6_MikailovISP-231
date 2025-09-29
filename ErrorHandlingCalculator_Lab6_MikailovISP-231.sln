@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorHandlingCalculator_Lab6_MikailovISP-231", "ErrorHandlingCalculator_Lab6_MikailovISP-231.csproj", "{DFAE68CB-BD6B-4330-A403-2D6749C82CEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFAE68CB-BD6B-4330-A403-2D6749C82CEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFAE68CB-BD6B-4330-A403-2D6749C82CEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFAE68CB-BD6B-4330-A403-2D6749C82CEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFAE68CB-BD6B-4330-A403-2D6749C82CEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {558FE6C1-C7C1-4DA7-8D10-BF4879A81439}
+	EndGlobalSection
+EndGlobal
